@@ -855,6 +855,15 @@
     />
     <subtype android:icon="@drawable/ic_ime_switcher"
         android:label="@string/subtype_generic"
+        android:subtypeId="0x82754dfe"
+        android:imeSubtypeLocale="mt"
+        android:languageTag="mt"
+        android:imeSubtypeMode="keyboard"
+        android:imeSubtypeExtraValue="AsciiCapable,EmojiCapable"
+        android:isAsciiCapable="true"
+    />
+    <subtype android:icon="@drawable/ic_ime_switcher"
+        android:label="@string/subtype_generic"
         android:subtypeId="0x3f5a9c2e"
         android:imeSubtypeLocale="mwl"
         android:languageTag="mwl"
